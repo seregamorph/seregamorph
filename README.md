@@ -102,7 +102,8 @@ last years dedicated to build tooling and Developer Productivity Engineering
 * [jackson-databind](https://github.com/FasterXML/jackson-databind)
   - [Fix default CharSequence serialization](https://github.com/FasterXML/jackson-databind/pull/3332)
 * [IntelliJ IDEA Community Edition](https://github.com/JetBrains/intellij-community)
-  - [Fix maven import for non-case sensitive unique artifactId](https://github.com/JetBrains/intellij-community/pull/2435)
+  - [IDEA-320329 - Fix Maven import for non-case sensitive unique artifactId](https://github.com/JetBrains/intellij-community/pull/2435)
+  - [IDEA-397101 - fix Maven 3.10.3 reimport](https://github.com/JetBrains/intellij-community/pull/3816)
 * [spring-framework](https://github.com/spring-projects/spring-framework)
   - [Optimize context caching in the TestContext framework](https://github.com/spring-projects/spring-framework/issues/32289) \[open\]
   - [Add missing @Deprecated(forRemoval = true)](https://github.com/spring-projects/spring-framework/issues/36591)
