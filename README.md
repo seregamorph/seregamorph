@@ -85,7 +85,7 @@ last years dedicated to build tooling and Developer Productivity Engineering
 
 </details>
 
-### Opensource contributions
+### Open-source contributions
 <details>
   <summary>Click to expand</summary>
 
@@ -93,6 +93,8 @@ last years dedicated to build tooling and Developer Productivity Engineering
   - [connectTimeout support](https://github.com/pgjdbc/pgjdbc/pull/140)
 * [maven](https://maven.apache.org/)
   - [Fix DefaultExceptionHandler NPE](https://github.com/apache/maven/pull/241)
+* [Maven Wrapper](https://github.com/apache/maven-wrapper)
+  - [Do not print the password of the distributionUrl in mvnw](https://github.com/apache/maven-wrapper/pull/519)
 * [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin)
   - [Self repairing in case of corrupted state](https://github.com/eirslett/frontend-maven-plugin/pull/807)
   - [Support arm64 binaries since Node.js v16](https://github.com/eirslett/frontend-maven-plugin/pull/970)
